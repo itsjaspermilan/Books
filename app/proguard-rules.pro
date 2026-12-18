@@ -1,0 +1,1 @@
+-keepclassmembers class dev.books.ui.ReaderBridge { @android.webkit.JavascriptInterface <methods>; }
